@@ -23,7 +23,7 @@ A small Python job feed API that cleans, filters, and searches fictional job pos
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/avinash529/job-feed-starter.git
 cd job-feed-starter
 ```
 
