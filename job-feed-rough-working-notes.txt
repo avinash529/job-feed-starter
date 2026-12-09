@@ -1,0 +1,58 @@
+JOB FEED STARTER - ROUGH WORKING NOTES
+
+Project: job-feed-starter Selected track: Backend Repository:
+https://github.com/avinash529/job-feed-starter
+
+1.  Initial issues
+
+-   City matching did not handle differences in letter case
+    consistently.
+-   Experience ranges such as “0-2 yrs” and “1-3 years” were not parsed
+    correctly for fresher filtering.
+-   Duplicate detection needed to ignore case differences and URL
+    tracking parameters.
+
+2.  Changes made
+
+-   Updated city normalization and city-alias handling.
+-   Updated experience parsing to use the lowest number in an experience
+    range.
+-   Improved duplicate detection by comparing company, job title and
+    city without case sensitivity.
+-   Normalized job URLs by removing tracking parameters such as
+    utm_source, fbclid and gclid.
+-   Added search(jobs, city=None, role_contains=None, fresher_only=True)
+    in jobfeed/feed.py.
+-   Added a GET /jobs endpoint in jobfeed/api.py using Python’s built-in
+    HTTP server.
+-   Added filtering by city, role and fresher status, with results
+    sorted by posted date (newest first).
+
+3.  Testing and checks
+
+-   Ran the provided pytest tests.
+-   Result: 3 passed.
+-   Manually checked the city and role search parameters through the
+    API.
+-   Checked that results are ordered by posted date, newest first.
+
+4.  Files updated or added
+
+-   jobfeed/feed.py
+-   jobfeed/api.py
+-   README.md
+-   NOTES.md
+
+5.  What I replaced or discarded
+
+-   Replaced the original field-only duplicate check with URL-aware
+    duplicate detection.
+-   Kept the provided tests unchanged.
+
+6.  AI assistance I used AI assistance to help understand the failing
+    tests, discuss possible fixes, implement the backend search and API,
+    and review the documentation. I ran the tests and checked the API
+    locally.
+
+These are rough working notes summarizing the work and checks performed
+during the task.
