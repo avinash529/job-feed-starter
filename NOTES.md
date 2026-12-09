@@ -9,4 +9,4 @@
 7. Added a GET /jobs HTTP endpoint using Python's built-in HTTP server.
 8. Tested the API endpoints and search filters locally.
 9. All 3 provided pytest tests pass.
-10. No original tests were modified.
+10. Replaced the original field-only deduplication approach with URL-aware deduplication; no original tests were modified.
